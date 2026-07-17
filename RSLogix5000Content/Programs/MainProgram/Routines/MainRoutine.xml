@@ -6,7 +6,7 @@
       <Text><![CDATA[XIC(bit0)OTE(botO_0);]]></Text>
     </Rung>
     <Rung Type="N">
-      <Comment><![CDATA[comment for vcs]]></Comment>
+      <Comment><![CDATA[new comment]]></Comment>
       <Text><![CDATA[XIC(bit2)OTE(botO_0);]]></Text>
     </Rung>
   </RLLContent>
