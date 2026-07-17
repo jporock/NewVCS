@@ -2,6 +2,7 @@
 <Routine Name="MainRoutine" Type="RLL">
   <RLLContent>
     <Rung Type="N">
+      <Comment><![CDATA[comment for vcs]]></Comment>
       <Text><![CDATA[XIC(bit0)OTE(botO_0);]]></Text>
     </Rung>
   </RLLContent>
