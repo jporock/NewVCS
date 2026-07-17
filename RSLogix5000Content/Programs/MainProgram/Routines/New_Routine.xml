@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Routine Name="New_Routine" Type="RLL">
+  <RLLContent>
+    <Rung Type="N">
+      <Text><![CDATA[XIC(bit5)OTU(bito_10);]]></Text>
+    </Rung>
+  </RLLContent>
+</Routine>
